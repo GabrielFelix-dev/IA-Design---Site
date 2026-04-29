@@ -1,4 +1,4 @@
-# 🍾 Premium Bottle - Landing Page Interativa
+# Landing Page Interativa
 
 Uma landing page de alto padrão projetada para apresentar uma garrafa premium, com foco em uma experiência de usuário imersiva. O grande destaque do projeto é o efeito de "Video Scrubbing" sincronizado com a barra de rolagem (estilo Apple), onde o vídeo avança ou retrocede de acordo com o scroll do usuário, sem travamentos.
 
